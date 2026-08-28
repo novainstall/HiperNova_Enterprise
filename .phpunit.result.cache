@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"NovaSEOAI\\Tests\\CoreTest::test_container_singleton":0.003,"NovaSEOAI\\Tests\\CoreTest::test_container_binding_and_resolution":0.001,"NovaSEOAI\\Tests\\CoreTest::test_logger_instantiation":0}}
