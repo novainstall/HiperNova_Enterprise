@@ -1,0 +1,20 @@
+.nova-seo-dashboard {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    margin: 20px;
+}
+
+.nova-seo-health-card {
+    background: #ffffff;
+    border: 1px solid #ccd0d4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.nova-seo-action-center {
+    background: #f8f9fa;
+    border-left: 4px solid #007cba;
+    padding: 15px 20px;
+    border-radius: 4px;
+}
