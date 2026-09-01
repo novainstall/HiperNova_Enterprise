@@ -1,0 +1,10 @@
+{
+  "name": "nova-seo-ai",
+  "version": "1.0.0",
+  "description": "AI-native WordPress SEO / AEO / GEO / Local SEO Platform",
+  "main": "admin/assets/js/index.js",
+  "scripts": {
+    "build": "echo \"No JS build required for lightweight admin core\""
+  },
+  "license": "GPL-2.0-or-later"
+}
