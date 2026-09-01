@@ -1,0 +1,3 @@
+## 2026-09-01 - Exact Redirect Hash Map Indexing
+**Learning:** In WordPress plugins managing URL redirects, linear scans ($O(N)$) over hundreds or thousands of redirect rules on every HTTP request cause measurable overhead due to string trimming and regex processing. Indexing exact redirects into a hash map by normalized URL enables $O(1)$ constant-time lookups for exact redirects while preserving linear evaluation order when regex rules exist.
+**Action:** When searching flat collections for string key matches, index exact match keys into an associative array hash map on insertion and check `$index[$key]` before looping.
